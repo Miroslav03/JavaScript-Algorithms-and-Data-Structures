@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Dependencies
+node_modules/
+
+# IDEs
+.idea/
+.vscode/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# Build output
+dist/
+build/
+
+# Test coverage
+coverage/.DS_Store
